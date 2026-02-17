@@ -1,0 +1,23 @@
+/* ========================================
+   APP GLOBAL STYLES
+   ======================================== */
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app main {
+  flex: 1;
+}
+
+/* Section separator line */
+.app main>section:not(:first-child)::before {
+  content: '';
+  display: block;
+  max-width: 200px;
+  height: 1px;
+  background: var(--accent-gradient);
+  margin: 0 auto;
+  opacity: 0.3;
+}

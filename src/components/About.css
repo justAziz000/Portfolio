@@ -1,0 +1,125 @@
+/* ========================================
+   ABOUT SECTION
+   ======================================== */
+.about__header {
+    margin-bottom: var(--space-3xl);
+}
+
+.about__grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-3xl);
+    align-items: start;
+}
+
+/* Text Block */
+.about__text-block {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xl);
+}
+
+.about__avatar {
+    position: relative;
+    width: 100px;
+    height: 100px;
+}
+
+.about__avatar-inner {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    background: var(--bg-card);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--accent-secondary);
+    position: relative;
+    z-index: 1;
+    border: 2px solid var(--border-color);
+}
+
+.about__avatar-ring {
+    position: absolute;
+    inset: -4px;
+    border-radius: 50%;
+    background: var(--accent-gradient);
+    opacity: 0.5;
+    animation: spin-slow 10s linear infinite;
+    z-index: 0;
+}
+
+.about__bio {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+}
+
+.about__bio p {
+    color: var(--text-secondary);
+    line-height: 1.8;
+    font-size: var(--font-size-base);
+}
+
+.about__bio strong {
+    color: var(--text-primary);
+}
+
+.about__bio em {
+    color: var(--accent-secondary);
+    font-style: italic;
+}
+
+/* Highlights */
+.about__highlights {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+}
+
+.about__highlight {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--space-lg);
+    padding: var(--space-lg);
+}
+
+.about__highlight-icon {
+    flex-shrink: 0;
+    width: 48px;
+    height: 48px;
+    border-radius: var(--radius-md);
+    background: rgba(108, 92, 231, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--accent-secondary);
+}
+
+.about__highlight-title {
+    font-size: var(--font-size-base);
+    font-weight: 700;
+    margin-bottom: var(--space-xs);
+    color: var(--text-primary);
+}
+
+.about__highlight-text {
+    font-size: var(--font-size-sm);
+    color: var(--text-muted);
+    line-height: 1.6;
+}
+
+/* ========================================
+   RESPONSIVE
+   ======================================== */
+@media (max-width: 768px) {
+    .about__grid {
+        grid-template-columns: 1fr;
+        gap: var(--space-2xl);
+    }
+
+    .about__text-block {
+        align-items: center;
+        text-align: center;
+    }
+}
